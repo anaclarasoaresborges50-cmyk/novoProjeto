@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(169, 17, 88);
+    color: rgb(242, 149, 206);
+}
+h1{
+    text-align: center;
+    font-size: 30px;
+}
+p{
+    font-size: 20px;
+    color: rgb(242, 149, 206);
+}
+button{
+    padding: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(242, 149, 206);
+    color: rgb(255, 255, 255);
+}
